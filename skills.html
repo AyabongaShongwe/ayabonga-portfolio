@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Skills | Ayabonga Shongwe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Ayabonga.</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+         <button id="themeToggle" class="theme-toggle">
+    ☀️ Light Mode
+</button>
+    </header>
+
+    <main>
+
+        <p class="welcome">WHAT I BRING TO THE TABLE</p>
+
+        <h1>My Technical Skills</h1>
+
+        <p>
+            My technical skills are growing through learning,
+            practice and hands-on projects. Here are the areas
+            I am developing and exploring.
+        </p>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Building structured and meaningful web pages.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Designing attractive and responsive website layouts.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Adding interactivity and dynamic features to websites.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Java</h3>
+                <p>Learning programming and developing web applications.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>MySQL</h3>
+                <p>Working with databases and managing application data.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Computer Networks</h3>
+                <p>Understanding network communication, connectivity and infrastructure.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Problem Solving</h3>
+                <p>Analyzing challenges and finding practical solutions.</p>
+            </div>
+
+        </div>
+
+        <div class="home-buttons">
+            <a href="projects.html" class="btn">Explore My Projects</a>
+            <a href="contact.html" class="btn">Contact Me</a>
+        </div>
+
+    </main>
+
+    <footer>
+                <div class="skills-marquee">
+    <div class="marquee-content">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java</span>
+        <span>MySQL</span>
+        <span>Computer Networks</span>
+        <span>Web Development</span>
+
+        <!-- Repeat for continuous movement -->
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java</span>
+        <span>MySQL</span>
+        <span>Computer Networks</span>
+        <span>Web Development</span>
+    </div>
+</div>
+        <p>&copy; 2026 Ayabonga Shongwe. All Rights Reserved.</p>
+    </footer>
+<script>
+const revealElements = document.querySelectorAll(
+    'main h1, main h2, .about-section, .skill-card, .project-card, .contact-item'
+);
+
+revealElements.forEach(element => {
+    element.classList.add('reveal');
+});
+
+function revealOnScroll() {
+    revealElements.forEach(element => {
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 100) {
+            element.classList.add('active');
+        }
+    });
+}
+
+window.addEventListener('scroll', revealOnScroll);
+revealOnScroll();
+</script>
+
+<button id="backToTop" title="Back to Top">
+    ^
+</button>
+<script>
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        backToTop.style.display = "block";
+    } else {
+        backToTop.style.display = "none";
+    }
+});
+
+backToTop.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script>
+
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", function () {
+    navMenu.classList.toggle("show-menu");
+});
+</script>
+
+
+<script>
+const themeToggle = document.getElementById("themeToggle");
+
+// Load saved theme
+if (localStorage.getItem("theme") === "light") {
+    document.body.classList.add("light-mode");
+}
+
+function updateThemeButton() {
+    if (document.body.classList.contains("light-mode")) {
+        themeToggle.textContent = "🌙 Dark Mode";
+    } else {
+        themeToggle.textContent = "☀️ Light Mode";
+    }
+}
+
+updateThemeButton();
+
+// Change theme when clicked
+themeToggle.addEventListener("click", function () {
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+        localStorage.setItem("theme", "light");
+    } else {
+        localStorage.setItem("theme", "dark");
+    }
+
+    updateThemeButton();
+});
+</script>
+
+
+</body>
+</html>

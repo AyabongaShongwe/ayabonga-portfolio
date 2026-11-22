@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Me | Ayabonga Shongwe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <h2>Ayabonga.</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+         <button id="themeToggle" class="theme-toggle">
+    ☀️ Light Mode
+</button>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <main>
+
+        <section class="about-section">
+
+            <p class="welcome">GET TO KNOW ME</p>
+
+            <h1>About Me</h1>
+
+            <h2>Passionate About Technology. Driven By Creativity.</h2>
+
+            <p>
+                My name is Ayabonga Shongwe, and I am an IT student
+                with a strong interest in web development and
+                modern technology.
+            </p>
+
+            <p>
+                I enjoy exploring how websites are designed,
+                developed and brought to life. My interest in
+                technology motivates me to keep learning,
+                experimenting and improving my development skills.
+            </p>
+
+            <p>
+                I believe that every great developer starts with
+                curiosity, patience and a willingness to learn.
+                I approach every new challenge as an opportunity
+                to gain knowledge and become better at what I do.
+            </p>
+
+        </section>
+
+        <!-- MY JOURNEY -->
+        <section class="about-section">
+
+            <h2>My Journey</h2>
+
+            <p>
+                My journey in IT is helping me develop an
+                understanding of programming, web technologies
+                and database systems.
+            </p>
+
+            <p>
+                One of the projects I have been working on is
+                ChatConnect, a Java-based web application that
+                allows users and administrators to communicate.
+                Building this project has helped me explore
+                application development and database integration.
+            </p>
+
+        </section>
+
+        <!-- MY GOAL -->
+        <section class="about-section">
+
+            <h2>My Vision</h2>
+
+            <p>
+                My goal is to become a skilled web developer
+                capable of creating modern, responsive and
+                meaningful digital experiences.
+            </p>
+
+            <p>
+                I look forward to learning new technologies,
+                working on challenging projects and turning
+                creative ideas into real-world solutions.
+            </p>
+
+        </section>
+
+        <!-- BUTTON -->
+        <div class="home-buttons">
+            <a href="skills.html" class="btn">Explore My Skills</a>
+            <a href="projects.html" class="btn">View My Projects</a>
+        </div>
+
+    </main>
+    
+  
+
+    <!-- FOOTER -->
+    <footer>
+                <div class="skills-marquee">
+    <div class="marquee-content">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java</span>
+        <span>MySQL</span>
+        <span>Computer Networks</span>
+        <span>Web Development</span>
+
+        <!-- Repeat for continuous movement -->
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java</span>
+        <span>MySQL</span>
+        <span>Computer Networks</span>
+        <span>Web Development</span>
+    </div>
+</div>
+        <p>&copy; 2026 Ayabonga Shongwe. All Rights Reserved.</p>
+    </footer>
+<script>
+const revealElements = document.querySelectorAll(
+    'main h1, main h2, .about-section, .skill-card, .project-card, .contact-item'
+);
+
+revealElements.forEach(element => {
+    element.classList.add('reveal');
+});
+
+function revealOnScroll() {
+    revealElements.forEach(element => {
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 100) {
+            element.classList.add('active');
+        }
+    });
+}
+
+window.addEventListener('scroll', revealOnScroll);
+revealOnScroll();
+</script>
+
+<button id="backToTop" title="Back to Top">
+    ^
+</button>
+
+<script>
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        backToTop.style.display = "block";
+    } else {
+        backToTop.style.display = "none";
+    }
+});
+
+backToTop.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script>
+
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", function () {
+    navMenu.classList.toggle("show-menu");
+});
+</script>
+
+
+<script>
+const themeToggle = document.getElementById("themeToggle");
+
+// Load saved theme
+if (localStorage.getItem("theme") === "light") {
+    document.body.classList.add("light-mode");
+}
+
+function updateThemeButton() {
+    if (document.body.classList.contains("light-mode")) {
+        themeToggle.textContent = "🌙 Dark Mode";
+    } else {
+        themeToggle.textContent = "☀️ Light Mode";
+    }
+}
+
+updateThemeButton();
+
+// Change theme when clicked
+themeToggle.addEventListener("click", function () {
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+        localStorage.setItem("theme", "light");
+    } else {
+        localStorage.setItem("theme", "dark");
+    }
+
+    updateThemeButton();
+});
+</script>
+
+
+</body>
+</html>

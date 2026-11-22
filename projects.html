@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Projects | Ayabonga Shongwe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <h2>Ayabonga.</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+         <button id="themeToggle" class="theme-toggle">
+    ☀️ Light Mode
+</button>
+    </header>
+
+    <!-- PROJECTS SECTION -->
+    <main>
+
+        <p class="welcome">MY WORK & EXPERIENCE</p>
+
+        <h1>My Projects</h1>
+
+        <p>
+            Here are some of the projects I have worked on
+            while developing my programming and web development
+            skills. Each project represents an opportunity to
+            learn, create and improve.
+        </p>
+
+        <div class="projects-container">
+
+            <!-- PROJECT ONE -->
+            <div class="project-card">
+
+                <h3>ChatConnect</h3>
+
+                <p>
+                    ChatConnect is a Java-based web application
+                    designed to allow users and administrators
+                    to communicate through a messaging system.
+                </p>
+
+                <p>
+                    The application includes user registration,
+                    login functionality, separate user and admin
+                    dashboards, and real-time-style messaging
+                    between users and administrators.
+                </p>
+
+                <h4>Technologies Used</h4>
+
+                <p>
+                    Java | JSP | HTML | CSS | MySQL | GlassFish
+                </p>
+
+                <span class="project-status">Developed Project</span>
+
+            </div>
+
+            <!-- PROJECT TWO -->
+            <div class="project-card">
+
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    A personal website created to introduce myself,
+                    showcase my technical skills, present my work
+                    and provide a way for people to contact me.
+                </p>
+
+                <h4>Technologies Used</h4>
+
+                <p>
+                    HTML | CSS | JavaScript
+                </p>
+
+                <span class="project-status">In Progress</span>
+
+            </div>
+
+        </div>
+
+        <div class="home-buttons">
+            <a href="skills.html" class="btn">My Skills</a>
+            <a href="contact.html" class="btn">Contact Me</a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+                <div class="skills-marquee">
+    <div class="marquee-content">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java</span>
+        <span>MySQL</span>
+        <span>Computer Networks</span>
+        <span>Web Development</span>
+
+        <!-- Repeat for continuous movement -->
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java</span>
+        <span>MySQL</span>
+        <span>Computer Networks</span>
+        <span>Web Development</span>
+    </div>
+</div>
+        <p>&copy; 2026 Ayabonga Shongwe. All Rights Reserved.</p>
+    </footer>
+<script>
+const revealElements = document.querySelectorAll(
+    'main h1, main h2, .about-section, .skill-card, .project-card, .contact-item'
+);
+
+revealElements.forEach(element => {
+    element.classList.add('reveal');
+});
+
+function revealOnScroll() {
+    revealElements.forEach(element => {
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 100) {
+            element.classList.add('active');
+        }
+    });
+}
+
+window.addEventListener('scroll', revealOnScroll);
+revealOnScroll();
+</script>
+
+<button id="backToTop" title="Back to Top">
+    ^
+</button>
+<script>
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        backToTop.style.display = "block";
+    } else {
+        backToTop.style.display = "none";
+    }
+});
+
+backToTop.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script>
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", function () {
+    navMenu.classList.toggle("show-menu");
+});
+</script>
+
+
+<script>
+const themeToggle = document.getElementById("themeToggle");
+
+// Load saved theme
+if (localStorage.getItem("theme") === "light") {
+    document.body.classList.add("light-mode");
+}
+
+function updateThemeButton() {
+    if (document.body.classList.contains("light-mode")) {
+        themeToggle.textContent = "🌙 Dark Mode";
+    } else {
+        themeToggle.textContent = "☀️ Light Mode";
+    }
+}
+
+updateThemeButton();
+
+// Change theme when clicked
+themeToggle.addEventListener("click", function () {
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+        localStorage.setItem("theme", "light");
+    } else {
+        localStorage.setItem("theme", "dark");
+    }
+
+    updateThemeButton();
+});
+</script>
+
+</body>
+</html>
