@@ -20,12 +20,13 @@
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="skills.html">Skills</a>
-            <a href="projects.html">Projects</a>
+            <a href="projects.html" class="active">Projects</a>
             <a href="contact.html">Contact</a>
         </nav>
-         <button id="themeToggle" class="theme-toggle">
-    ☀️ Light Mode
-</button>
+
+        <button id="themeToggle" class="theme-toggle">
+            ☀️ Light Mode
+        </button>
     </header>
 
     <!-- PROJECTS SECTION -->
@@ -58,8 +59,8 @@
                 <p>
                     The application includes user registration,
                     login functionality, separate user and admin
-                    dashboards, and real-time-style messaging
-                    between users and administrators.
+                    dashboards, and messaging between users and
+                    administrators.
                 </p>
 
                 <h4>Technologies Used</h4>
@@ -95,124 +96,228 @@
 
         </div>
 
+        <!-- PROJECT GALLERY -->
+        <section class="project-gallery">
+
+            <h2>My Project Gallery</h2>
+
+            <p>
+                Here are some screenshots of my practical work
+                and projects.
+            </p>
+
+            <div class="gallery-container">
+
+                <!-- CHATCONNECT IMAGE -->
+                <div class="gallery-item">
+
+                    <img src="images/projects/chatconnect.jpg"
+                         alt="ChatConnect application screenshot">
+
+                    <h3>ChatConnect</h3>
+
+                    <p>
+                        A Java web-based messaging application.
+                    </p>
+
+                </div>
+
+                <!-- PORTFOLIO IMAGE -->
+                <div class="gallery-item">
+
+                    <img src="images/projects/portfolio.png"
+                         alt="Personal portfolio website screenshot">
+
+                    <h3>Personal Portfolio</h3>
+
+                    <p>
+                        My personal website built using HTML,
+                        CSS and JavaScript.
+                    </p>
+
+                </div>
+
+                <!-- NETWORKING IMAGE -->
+                <div class="gallery-item">
+
+                    <img src="images/projects/topology.jpg"
+                         alt="Computer networking project screenshot">
+
+                    <h3>Computer Networking</h3>
+
+                    <p>
+                        Practical networking configurations
+                        and projects.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- NAVIGATION BUTTONS -->
         <div class="home-buttons">
+
             <a href="skills.html" class="btn">My Skills</a>
+
             <a href="contact.html" class="btn">Contact Me</a>
+
         </div>
 
     </main>
 
     <!-- FOOTER -->
     <footer>
-                <div class="skills-marquee">
-    <div class="marquee-content">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>Java</span>
-        <span>MySQL</span>
-        <span>Computer Networks</span>
-        <span>Web Development</span>
 
-        <!-- Repeat for continuous movement -->
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>Java</span>
-        <span>MySQL</span>
-        <span>Computer Networks</span>
-        <span>Web Development</span>
-    </div>
-</div>
+        <div class="skills-marquee">
+
+            <div class="marquee-content">
+
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Java</span>
+                <span>MySQL</span>
+                <span>Computer Networks</span>
+                <span>Web Development</span>
+
+                <!-- Repeat for continuous movement -->
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Java</span>
+                <span>MySQL</span>
+                <span>Computer Networks</span>
+                <span>Web Development</span>
+
+            </div>
+
+        </div>
+
         <p>&copy; 2026 Ayabonga Shongwe. All Rights Reserved.</p>
+
     </footer>
-<script>
-const revealElements = document.querySelectorAll(
-    'main h1, main h2, .about-section, .skill-card, .project-card, .contact-item'
-);
 
-revealElements.forEach(element => {
-    element.classList.add('reveal');
-});
+    <!-- SCROLL REVEAL -->
+    <script>
 
-function revealOnScroll() {
-    revealElements.forEach(element => {
-        const windowHeight = window.innerHeight;
-        const elementTop = element.getBoundingClientRect().top;
+        const revealElements = document.querySelectorAll(
+            'main h1, main h2, .project-card, .gallery-item'
+        );
 
-        if (elementTop < windowHeight - 100) {
-            element.classList.add('active');
+        revealElements.forEach(element => {
+            element.classList.add('reveal');
+        });
+
+        function revealOnScroll() {
+
+            revealElements.forEach(element => {
+
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+
+                if (elementTop < windowHeight - 100) {
+                    element.classList.add('active');
+                }
+
+            });
+
         }
-    });
-}
 
-window.addEventListener('scroll', revealOnScroll);
-revealOnScroll();
-</script>
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll();
 
-<button id="backToTop" title="Back to Top">
-    ^
-</button>
-<script>
-const backToTop = document.getElementById("backToTop");
+    </script>
 
-window.addEventListener("scroll", function () {
-    if (window.scrollY > 300) {
-        backToTop.style.display = "block";
-    } else {
-        backToTop.style.display = "none";
-    }
-});
+    <!-- BACK TO TOP -->
+    <button id="backToTop" title="Back to Top">
+        ^
+    </button>
 
-backToTop.addEventListener("click", function () {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
-});
-</script>
+    <script>
 
-<script>
-const menuToggle = document.getElementById("menuToggle");
-const navMenu = document.getElementById("navMenu");
+        const backToTop = document.getElementById("backToTop");
 
-menuToggle.addEventListener("click", function () {
-    navMenu.classList.toggle("show-menu");
-});
-</script>
+        window.addEventListener("scroll", function () {
 
+            if (window.scrollY > 300) {
+                backToTop.style.display = "block";
+            } else {
+                backToTop.style.display = "none";
+            }
 
-<script>
-const themeToggle = document.getElementById("themeToggle");
+        });
 
-// Load saved theme
-if (localStorage.getItem("theme") === "light") {
-    document.body.classList.add("light-mode");
-}
+        backToTop.addEventListener("click", function () {
 
-function updateThemeButton() {
-    if (document.body.classList.contains("light-mode")) {
-        themeToggle.textContent = "🌙 Dark Mode";
-    } else {
-        themeToggle.textContent = "☀️ Light Mode";
-    }
-}
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
 
-updateThemeButton();
+        });
 
-// Change theme when clicked
-themeToggle.addEventListener("click", function () {
-    document.body.classList.toggle("light-mode");
+    </script>
 
-    if (document.body.classList.contains("light-mode")) {
-        localStorage.setItem("theme", "light");
-    } else {
-        localStorage.setItem("theme", "dark");
-    }
+    <!-- MOBILE MENU -->
+    <script>
 
-    updateThemeButton();
-});
-</script>
+        const menuToggle = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("navMenu");
+
+        if (menuToggle && navMenu) {
+
+            menuToggle.addEventListener("click", function () {
+                navMenu.classList.toggle("show-menu");
+            });
+
+        }
+
+    </script>
+
+    <!-- DARK AND LIGHT MODE -->
+    <script>
+
+        const themeToggle = document.getElementById("themeToggle");
+
+        if (localStorage.getItem("theme") === "light") {
+            document.body.classList.add("light-mode");
+        }
+
+        function updateThemeButton() {
+
+            if (!themeToggle) return;
+
+            if (document.body.classList.contains("light-mode")) {
+                themeToggle.textContent = "🌙 Dark Mode";
+            } else {
+                themeToggle.textContent = "☀️ Light Mode";
+            }
+
+        }
+
+        updateThemeButton();
+
+        if (themeToggle) {
+
+            themeToggle.addEventListener("click", function () {
+
+                document.body.classList.toggle("light-mode");
+
+                if (document.body.classList.contains("light-mode")) {
+                    localStorage.setItem("theme", "light");
+                } else {
+                    localStorage.setItem("theme", "dark");
+                }
+
+                updateThemeButton();
+
+            });
+
+        }
+
+    </script>
 
 </body>
 </html>

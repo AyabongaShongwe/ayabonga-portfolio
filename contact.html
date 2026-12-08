@@ -9,7 +9,10 @@
 
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- EmailJS library -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 
 <body>
@@ -23,17 +26,16 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
             <a href="about.html">About</a>
             <a href="skills.html">Skills</a>
             <a href="projects.html">Projects</a>
-            <a href="contact.html">Contact</a>
+            <a href="contact.html" class="active">Contact</a>
         </nav>
-        
-         <button id="themeToggle" class="theme-toggle">
-    ☀️ Light Mode
-</button>
+
+        <button id="themeToggle" class="theme-toggle">
+            ☀️ Light Mode
+        </button>
     </header>
 
     <!-- CONTACT SECTION -->
     <main>
-
         <div class="contact-container">
 
             <p class="welcome">LET'S CONNECT</p>
@@ -59,7 +61,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                 <div class="contact-item">
                     <h3>Email</h3>
                     <p>
-                        <a href="mailto:your-email@example.com">
+                        <a href="mailto:mthulisiayabonga29@gmail.com">
                             mthulisiayabonga29@gmail.com
                         </a>
                     </p>
@@ -77,158 +79,242 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
             </div>
 
-            <a href="mthulisiayabonga29@gmail.com" class="btn">
-                Message
+            <a href="#message-form" class="btn">
+                <i class="fas fa-envelope"></i> Message Me
             </a>
 
         </div>
 
+        <!-- MESSAGE FORM -->
+        <section class="message-section" id="message-form">
+
+            <p class="welcome">SEND ME A MESSAGE</p>
+
+            <h2>Let's Talk</h2>
+
+            <p class="form-intro">
+                Fill in the form below. You can also attach a photo
+                or document if necessary.
+            </p>
+
+            <form id="contact-form" class="contact-form"
+                  enctype="multipart/form-data">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email address" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject"
+                       placeholder="What is your message about?" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="6"
+                          placeholder="Write your message here..."
+                          required></textarea>
+
+                <label for="attachment">Attach a File (Optional)</label>
+                <input type="file" id="attachment" name="attachment">
+
+                <small class="file-note">
+                    You can attach a photo, PDF, Word document or another file.
+                </small>
+
+                <button type="submit" class="btn" id="send-button">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+
+                <p id="form-status" role="status"></p>
+
+            </form>
+        </section>
+
     </main>
-    
 
+    <!-- SOCIAL LINKS -->
+    <div class="social-links">
+        <h2>Connect With Me</h2>
 
-<div class="social-links">
-    <h2>Connect With Me</h2>
+        <div class="social-icons">
 
-    <div class="social-icons">
+            <a href="https://github.com/AyabongaShongwe"
+               target="_blank" rel="noopener noreferrer"
+               class="github" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
 
-        <a href="https://github.com/AyabongaShongwe"
-           target="_blank" rel="noopener noreferrer"
-           class="github" title="GitHub">
-            <i class="fab fa-github"></i>
-        </a>
+            <a href="https://www.linkedin.com/in/Mthulisi%20Ayabonga/"
+               target="_blank" rel="noopener noreferrer"
+               class="linkedin" title="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
 
-        <a href="https://www.linkedin.com/in/Mthulisi Ayabonga/"
-           target="_blank" rel="noopener noreferrer"
-           class="linkedin" title="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
-        </a>
+            <a href="https://wa.me/26879598458"
+               target="_blank" rel="noopener noreferrer"
+               class="whatsapp" title="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
 
-        <a href="https://wa.me/26879598458"
-           target="_blank" rel="noopener noreferrer"
-           class="whatsapp" title="WhatsApp">
-            <i class="fab fa-whatsapp"></i>
-        </a>
-
+        </div>
     </div>
-</div>
-
-    
 
     <!-- FOOTER -->
     <footer>
-                <div class="skills-marquee">
-    <div class="marquee-content">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>Java</span>
-        <span>MySQL</span>
-        <span>Computer Networks</span>
-        <span>Web Development</span>
+        <div class="skills-marquee">
+            <div class="marquee-content">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Java</span>
+                <span>MySQL</span>
+                <span>Computer Networks</span>
+                <span>Web Development</span>
 
-        <!-- Repeat for continuous movement -->
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>Java</span>
-        <span>MySQL</span>
-        <span>Computer Networks</span>
-        <span>Web Development</span>
-    </div>
-</div>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Java</span>
+                <span>MySQL</span>
+                <span>Computer Networks</span>
+                <span>Web Development</span>
+            </div>
+        </div>
+
         <p>&copy; 2026 Ayabonga Shongwe. All Rights Reserved.</p>
     </footer>
-<script>
-const revealElements = document.querySelectorAll(
-    'main h1, main h2, .about-section, .skill-card, .project-card, .contact-item'
-);
 
-revealElements.forEach(element => {
-    element.classList.add('reveal');
-});
+    <!-- SCROLL REVEAL -->
+    <script>
+    const revealElements = document.querySelectorAll(
+        'main h1, main h2, .contact-item, .message-section'
+    );
 
-function revealOnScroll() {
     revealElements.forEach(element => {
-        const windowHeight = window.innerHeight;
-        const elementTop = element.getBoundingClientRect().top;
+        element.classList.add('reveal');
+    });
 
-        if (elementTop < windowHeight - 100) {
-            element.classList.add('active');
+    function revealOnScroll() {
+        revealElements.forEach(element => {
+            const windowHeight = window.innerHeight;
+            const elementTop = element.getBoundingClientRect().top;
+
+            if (elementTop < windowHeight - 100) {
+                element.classList.add('active');
+            }
+        });
+    }
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+    </script>
+
+    <!-- BACK TO TOP -->
+    <button id="backToTop" title="Back to Top">↑</button>
+
+    <script>
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", function () {
+        backToTop.style.display = window.scrollY > 300 ? "block" : "none";
+    });
+
+    backToTop.addEventListener("click", function () {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+    </script>
+
+    <!-- MOBILE MENU -->
+    <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+
+    if (menuToggle && navMenu) {
+        menuToggle.addEventListener("click", function () {
+            navMenu.classList.toggle("show-menu");
+        });
+    }
+    </script>
+
+    <!-- THEME SWITCHER -->
+    <script>
+    const themeToggle = document.getElementById("themeToggle");
+
+    if (localStorage.getItem("theme") === "light") {
+        document.body.classList.add("light-mode");
+    }
+
+    function updateThemeButton() {
+        if (document.body.classList.contains("light-mode")) {
+            themeToggle.textContent = "🌙 Dark Mode";
+        } else {
+            themeToggle.textContent = "☀️ Light Mode";
         }
-    });
-}
-
-window.addEventListener('scroll', revealOnScroll);
-revealOnScroll();
-</script>
-
-
-<button id="backToTop" title="Back to Top">
-    ^
-</button>
-
-<script>
-const backToTop = document.getElementById("backToTop");
-
-window.addEventListener("scroll", function () {
-    if (window.scrollY > 300) {
-        backToTop.style.display = "block";
-    } else {
-        backToTop.style.display = "none";
-    }
-});
-
-backToTop.addEventListener("click", function () {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
-});
-</script>
-
-
-<script>
-const menuToggle = document.getElementById("menuToggle");
-const navMenu = document.getElementById("navMenu");
-
-menuToggle.addEventListener("click", function () {
-    navMenu.classList.toggle("show-menu");
-});
-</script>
-
-
-<script>
-const themeToggle = document.getElementById("themeToggle");
-
-// Load saved theme
-if (localStorage.getItem("theme") === "light") {
-    document.body.classList.add("light-mode");
-}
-
-function updateThemeButton() {
-    if (document.body.classList.contains("light-mode")) {
-        themeToggle.textContent = "🌙 Dark Mode";
-    } else {
-        themeToggle.textContent = "☀️ Light Mode";
-    }
-}
-
-updateThemeButton();
-
-// Change theme when clicked
-themeToggle.addEventListener("click", function () {
-    document.body.classList.toggle("light-mode");
-
-    if (document.body.classList.contains("light-mode")) {
-        localStorage.setItem("theme", "light");
-    } else {
-        localStorage.setItem("theme", "dark");
     }
 
     updateThemeButton();
-});
-</script>
 
+    themeToggle.addEventListener("click", function () {
+        document.body.classList.toggle("light-mode");
+
+        if (document.body.classList.contains("light-mode")) {
+            localStorage.setItem("theme", "light");
+        } else {
+            localStorage.setItem("theme", "dark");
+        }
+
+        updateThemeButton();
+    });
+    </script>
+    
+    
+
+</body>
+</html>
+
+<script>
+    // Connect to EmailJS
+    emailjs.init({
+        publicKey: "lmZbm13XTR326l7wN"
+    });
+
+    // Handle the contact form
+    const contactForm = document.getElementById("contact-form");
+    const formStatus = document.getElementById("form-status");
+    const sendButton = document.getElementById("send-button");
+
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        sendButton.disabled = true;
+        sendButton.textContent = "Sending...";
+
+        emailjs.sendForm(
+            "service_fbn2tgs",
+            "template_tz67nrf",
+            contactForm
+        ).then(function() {
+            formStatus.textContent = "Message sent successfully!";
+            formStatus.style.color = "#00cc66";
+            contactForm.reset();
+
+     }).catch(function(error) {
+    formStatus.textContent = "Error: " + (error.text || JSON.stringify(error));
+    formStatus.style.color = "red";
+    console.error("EmailJS error:", error);
+
+        }).finally(function() {
+            sendButton.disabled = false;
+            sendButton.innerHTML =
+                '<i class="fas fa-paper-plane"></i> Send Message';
+        });
+    });
+</script>
 </body>
 </html>
